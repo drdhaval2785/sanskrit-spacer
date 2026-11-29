@@ -143,9 +143,11 @@ reports/             results.md, learning_curve.png
 
 ## Licence and attribution
 
-The code in this repository has no licence stated yet; add one before sharing it.
+The code in this repository is under the GNU General Public License v3 ([LICENSE](LICENSE)), as Manuscribe's is.
 
-The training data keeps the licences of its sources: Sanskrit Wikisource (CC BY-SA 4.0), SARIT (CC BY-SA 3.0) and Ambuda (CC0). Any redistributed copy of the dataset or of derivative text must carry the same CC BY-SA terms and credit those sources. Models trained on the data are not covered by this note; check with a licensing adviser before redistributing them.
+The training data keeps the licences of its sources: Sanskrit Wikisource (CC BY-SA 4.0), SARIT (CC BY-SA 3.0) and Ambuda (CC0). Any redistributed copy of the dataset or of derivative text must carry the same CC BY-SA terms and credit those sources.
+
+The trained weights are published in Manuscribe's recognition packs ([manuscribe-models](https://github.com/drdhaval2785/manuscribe-models)) under CC BY-SA 4.0, as the texts they learned from are; each pack's model card names those sources.
 
 Data compilation: Sri Mahalingam, *Pramāṇa: an open, linked database of Indian literature and primary sources*, https://doi.org/10.5281/zenodo.24408374.
 
