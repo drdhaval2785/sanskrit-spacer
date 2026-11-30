@@ -1,6 +1,6 @@
 # Sanskrit Spacer
 
-Version 0.14.0 (29 November 2026; `spacer_reference.__version__`), released with Manuscribe 0.14.0 (whose companions
+Version 0.14.1 (30 November 2026; `spacer_reference.__version__`), released with Manuscribe 0.14.1 (whose companions
 all carry the same version number), which runs its
 model in the browser. `spacer.json`'s own `version` (1) is the version of its format, which Manuscribe checks a pack
 against, and does not follow this one.
